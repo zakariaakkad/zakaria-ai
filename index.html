@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zakaria AI</title>
+<title>TrueNAS AI</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#101114;color:#eee;font-family:Arial,sans-serif;height:100vh;display:flex}
@@ -37,28 +37,28 @@ textarea{flex:1;resize:none;background:none;border:0;outline:none;color:white;mi
 </head>
 <body>
 <aside class="sidebar">
-<div class="logo">Zakaria AI</div>
+<div class="logo">TrueNAS AI</div>
 <button class="new" onclick="newChat()">+ Nieuwe chat</button>
 <div class="history" id="history"></div>
-<div class="status" id="status">Verbinden met Ollama...</div>
+<div class="status" id="status">Verbinden met TrueNAS AI...</div>
 </aside>
 <main>
 <header>
-<strong>Zakaria AI</strong>
+<strong>TrueNAS AI</strong>
 <select id="model"></select>
 </header>
 <div id="chat">
 <div class="welcome" id="welcome">
 <h1>Waarmee kan ik je helpen?</h1>
-<p>Je persoonlijke AI, verbonden met je eigen Ollama-server.</p>
+<p>Je persoonlijke AI, verbonden met je eigen AI-server.</p>
 </div>
 </div>
 <div class="composer">
 <div class="inputbox">
-<textarea id="prompt" placeholder="Stuur een bericht naar Zakaria AI..." rows="1"></textarea>
+<textarea id="prompt" placeholder="Stuur een bericht naar TrueNAS AI..." rows="1"></textarea>
 <button class="send" id="send" onclick="sendMessage()">➤</button>
 </div>
-<div class="note">Zakaria AI · Powered by jouw eigen Ollama-server</div>
+<div class="note">TrueNAS AI · Verbonden met je eigen AI-server</div>
 </div>
 </main>
 <script>
@@ -96,7 +96,7 @@ function loadChat(i){
 function renderMessages(){
  chat.innerHTML='';
  if(!current.length){
-  chat.innerHTML='<div class="welcome"><h1>Waarmee kan ik je helpen?</h1><p>Je persoonlijke AI, verbonden met je eigen Ollama-server.</p></div>';
+  chat.innerHTML='<div class="welcome"><h1>Waarmee kan ik je helpen?</h1><p>Je persoonlijke AI, verbonden met je eigen AI-server.</p></div>';
   return;
  }
  current.forEach(m=>addMessage(m.role,m.content));
@@ -126,10 +126,10 @@ async function loadModels(){
    o.value=m.name;o.textContent=m.name;
    modelSelect.appendChild(o);
   });
-  statusBox.textContent='● Ollama verbonden';
+  statusBox.textContent='● TrueNAS AI verbonden';
   statusBox.style.color='#4ade80';
  }catch(e){
-  statusBox.textContent='● Ollama offline: '+e.message;
+  statusBox.textContent='● TrueNAS AI offline: '+e.message;
   statusBox.style.color='#f87171';
  }
 }
